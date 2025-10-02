@@ -1,0 +1,81 @@
+.details {
+	position: relative;
+	background: var(--wite, #F7F3EA);
+	padding: 205px 0px 147px;
+	background: url('../image/detail/alips.svg') 12% 82%/ calc(74.75 / 16 * 1rem) calc(116 / 16 * 1rem) no-repeat,  url('../image/detail/Star.svg') 36% 62%/ calc(295 / 16 * 1rem) calc(295 / 16 * 1rem) no-repeat, url('../image/detail/line.svg') 100% 25%/ 100% no-repeat;
+	scroll-margin-top: 177px; 
+	@media (max-width: 992px){
+		scroll-margin-top: 0; 
+	background: url('../image/detail/alips.svg') 59% 91%/ calc(47.39 / 16 * 1rem) calc(73.54 / 16 * 1rem)  no-repeat,  url('../image/detail/Star.svg') 94% 81%/ calc(187 / 16 * 1rem) calc(187 / 16 * 1rem) no-repeat;
+  }
+  @media (max-width: 768px){
+	background: url('../image/detail/alips.svg') 59% 91%/ calc(47.39 / 16 * 1rem) calc(73.54 / 16 * 1rem)  no-repeat,  url('../image/detail/Star.svg') 94% 81%/ calc(187 / 16 * 1rem) calc(187 / 16 * 1rem) no-repeat;
+  }
+  @media (max-width: 650px){
+	background: url('../image/detail/alips.svg') 56% 91%/ calc(24.4 / 16 * 1rem) calc(37.87 / 16 * 1rem)   no-repeat,  url('../image/detail/Star.svg') 88% 87%/ calc(95 / 16 * 1rem) calc(95 / 16 * 1rem) no-repeat;
+  }
+}
+@media (max-width: 992px){
+	.details::after{
+		position: absolute;
+		z-index: -1;
+		content: '';
+		right: -536px;
+		 top: 93px;
+		 transform: rotate(15deg);
+		width: 979px;
+		height: 285px;
+		background: url('../image/detail/line.svg') -140% -1%/ calc(979 / 16 * 1rem) calc(285 / 16 * 1rem) no-repeat;
+	}
+  }
+  @media (max-width: 650px){
+	.details::after{
+		right: -650px;
+        top: 53px;
+	}
+  }
+
+
+.details__container {
+}
+.details__contant {
+	margin-left: auto;
+	width: 40.7%;
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(16 / 16 * 1rem);
+	text-align: justify;
+	@media (max-width: 1300px){
+		margin-right:7%;
+	}
+	@media (max-width: 992px){
+		 margin-right: auto; 
+		 margin-left: calc(25 / 16 * 1rem);
+		width: 69%;
+	}
+	@media (max-width: 500px){
+			margin-right:calc(0 / 16 * 1rem); 
+		margin-left: calc(0 / 16 * 1rem);
+	  width:100%;
+
+	  }
+
+}
+.details__contant-title{
+}
+.title {
+}
+.details__contant-wrapper {
+}
+.wrapper__details {
+}
+.wrapper__details-text {
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(24 / 16 * 1rem);
+	color:var(--main-header, #171614);
+	font-size: calc(24 / 16 * 1rem);
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: calc(-1 / 16 * 1rem);
+}

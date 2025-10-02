@@ -1,0 +1,56 @@
+:root {
+  --futura-font: 'Futura', sans-serif;
+  --IBMPlexMono-font: 'IBMPlexMono', monospace;
+  --inter-font: 'Inter', Arial, sans-serif;
+  --machrie-font: 'machrie', monospace;;
+  --montserrat-font: 'Montserrat', Arial, sans-serif;
+  --roboto-font: 'Roboto', Arial, sans-serif;
+  --sourceSerif-font: 'SourceSerif', Arial, sans-serif;
+
+  --main-header: #171614;
+  --bg-header: #E9D6EC;
+  --burger-header: #F2F1ED;
+  --yellow: #E1EA7E;
+  --wite: #F7F3EA;
+  --purple: #E9D6EC;
+  --footer-text: #c6c5c2;
+
+  /* --------------------------------- */
+  --dress-color-01: #C1DAF2;
+  --dress-color-02: #1776C2;
+  --dress-color-03: #FAD9EC;
+  --dress-color-04: #171614;
+  --dress-color-05: #D3DABE;
+}
+html {
+	scroll-behavior: smooth; 
+	width: 100%;
+ }
+ body {
+	width: 100%;
+	overflow-x: hidden;
+ }
+ *{box-sizing: border-box;}
+ /* Оболонка wrapper ============================================================================================================================================================================================================================================================================================================================================================================================================================================ */
+ /* блокируем прокрутку содержимого при открытом бургер-меню */
+ body.lock,
+ html.lock {
+   overflow: hidden; /* блокируем скролл */
+ }
+ .main{
+
+ }
+/* Ограничивающий  контейнер ====================================================================================================================================================================================================================== */
+ [class*="__container"] {
+	/* базовые стили для всех контейнеров */
+	padding-left: calc(40 / 16 * 1rem);
+	padding-right: calc(40 / 16 * 1rem);
+	margin: 0 auto;
+	max-width: 1320px;
+	@media (max-width:650px){
+		padding-left: calc(19 / 16 * 1rem);
+		padding-right: calc(19 / 16 * 1rem);	  
+	}
+}
+
+

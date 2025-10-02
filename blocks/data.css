@@ -1,0 +1,74 @@
+.data {
+	padding-top: calc(143 / 16 * 1rem);
+	padding-bottom: calc(142 / 16 * 1rem);
+	background: var(--yellow, #E1EA7E);
+	@media (max-width: 992px){
+	padding-top: calc(96 / 16 * 1rem);
+	padding-bottom: calc(102 / 16 * 1rem);
+		  
+	}
+	@media (max-width: 724px){
+		padding-top: calc(90 / 16 * 1rem);
+		padding-bottom: calc(87 / 16 * 1rem);
+	}
+}
+.data__container {
+}
+.data__wrapper {
+
+	padding: calc(86 / 16 * 1rem) calc(222 / 16 * 1rem);;
+	border-radius: 60%;
+	border: calc(1 / 16 * 1rem) solid var(--main-header);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	background:  url('../image/data/diamant.svg') 8% 50%/ calc(102 / 16 * 1rem) calc(114 / 16 * 1rem) no-repeat, url('../image/data/diamant.svg') 92% 50%/ calc(102 / 16 * 1rem) calc(114 / 16 * 1rem) no-repeat,  #F7F3EA;
+	@media (max-width: 992px){
+	padding: calc(158 / 16 * 1rem) calc(75 / 16 * 1rem) calc(78 / 16 * 1rem);
+	background:  url('../image/data/diamant.svg') 50% 15%/ calc(73 / 16 * 1rem) calc(82 / 16 * 1rem) no-repeat, #F7F3EA;  
+	row-gap: calc(16 / 16 * 1rem);
+	@media (max-width: 724px){
+	background:  url('../image/data/diamant.svg') 50% 25%/ calc(54 / 16 * 1rem) calc(62 / 16 * 1rem) no-repeat, #F7F3EA;  
+	}
+}
+	@media (max-width: 724px){
+		padding: calc(132 / 16 * 1rem) calc(170 / 16 * 1rem) calc(42 / 16 * 1rem);
+		margin-right: calc(-137 / 16 * 1rem);
+		margin-left: calc(-137 / 16 * 1rem);
+	}
+}
+.data__contant {
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(16 / 16 * 1rem);
+	color: var(--main-header, #171614);
+	@media (max-width: 724px){
+		row-gap: calc(12 / 16 * 1rem);
+	}
+}
+.data__data {
+	font-size: calc(32 / 16 * 1rem);
+	font-family: var(--IBMPlexMono-font, monospace);
+	font-weight: 400;
+	letter-spacing: calc(-1 / 16 * 1rem);
+	text-transform: uppercase;
+	@media (max-width: 724px){
+		font-size: calc(24 / 16 * 1rem);
+	}
+}
+.data__text{
+	font-size: calc(24 / 16 * 1rem);
+	font-family: var(--futura-font);
+	font-weight: 400;
+	line-height: normal;
+	margin-bottom: 0;
+	letter-spacing: calc(-1 / 16 * 1rem);
+	text-transform: none;
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(1 / 16 * 1rem);
+	@media (max-width: 724px){
+		font-size: calc(16 / 16 * 1rem);
+	}
+}

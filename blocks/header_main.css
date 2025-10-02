@@ -1,0 +1,87 @@
+.header__main {
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: url('../image/main/Star.png') 6.6% 13%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat, url('../image/main/Star.png')-11% 75%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat,  url('../image/main/Star.png') 108% 40%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat, url('../image/main/Star.png')25% 100%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat, url('../image/main/Star.png') 85% 0%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat, url('../image/main/Star.png')50% 50%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat, url('../image/main/Star.png')87% 95%/ calc(305 / 16 * 1rem) calc(305 / 16 * 1rem) no-repeat ;
+	position: relative;
+	@media (max-width: 981.98px){
+	z-index: 9;
+	background: url('../image/main/Star.png') 30% 0%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem)  no-repeat, url('../image/main/Star.png')80% 15%/ calc(207.38 / 16 * 1rem)calc(207.38 / 16 * 1rem) no-repeat,  url('../image/main/Star.png') 5% 25%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem) no-repeat, url('../image/main/Star.png')52% 45%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem) no-repeat, url('../image/main/Star.png') 11% 79%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem) no-repeat, url('../image/main/Star.png')100% 71%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem) no-repeat, url('../image/main/Star.png')63% 95%/ calc(207.38 / 16 * 1rem) calc(207.38 / 16 * 1rem)  no-repeat ;  
+	}
+	@media (max-width: 723px){
+	background: url('../image/main/Star.png') 15% 0%/  calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem) no-repeat, url('../image/main/Star.png')110% 16%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem) no-repeat,  url('../image/main/Star.png') -20% 30%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem) no-repeat, url('../image/main/Star.png')52% 58%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem)  no-repeat, url('../image/main/Star.png') -21% 90%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem)  no-repeat, url('../image/main/Star.png')125% 81%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem)  no-repeat, url('../image/main/Star.png')63% 100%/ calc(155.18 / 16 * 1rem) calc(155.18 / 16 * 1rem)  no-repeat ;  
+	}
+}
+.header__main::after{
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgb(255,255,255);
+background: -moz-linear-gradient(158deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.5646945224719101) 100%);
+background: -webkit-linear-gradient(158deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.5646945224719101) 100%);
+background: linear-gradient(158deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.5646945224719101) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#ffffff",endColorstr="#ffffff",GradientType=1);
+}
+.header__main_container {
+	position: relative;
+	z-index: 1;
+	padding-top: calc(210 / 16 * 1rem);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	row-gap:calc(46 / 16 * 1rem);
+	color: var(--main-header, #171614);
+	font-size: calc(96 / 16 * 1rem);
+	text-align: center;
+	font-family:  var(--machrie-font ,sans-serif);
+	font-weight: 600;
+	letter-spacing: calc(2 / 16 * 1rem);
+	text-transform: uppercase;
+	@media (max-width: 992px){
+		  font-size: calc(64 / 16 * 1rem);
+		  row-gap: calc(16 / 16 * 1rem);
+	}
+	@media (max-width: 724px){
+		  font-size: calc(40 / 16 * 1rem);
+	}
+	@media (max-width: 400px){
+	}
+}
+.header__main-name {
+display: flex;
+flex-direction: column;
+row-gap: calc(15 / 16 * 1rem);
+color: rgba(0, 0, 0, 0); 
+-webkit-text-stroke: 2px var(--main-header);
+font-size: calc(3vh + 2vw);
+
+@media (max-width: 724px){
+	color: rgba(0, 0, 0, 0); 
+	-webkit-text-stroke: calc(1 / 16 * 1rem) var(--main-header);
+
+}
+
+}
+.name-main {
+}
+.name-main__title {
+
+}
+.header__main-text {
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(15 / 16 * 1rem);
+	font-size: calc(4vh + 3vw);
+
+}
+.text-main {
+}
+.text-main__title {
+}

@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'Futura';
+  src: url(./futuralight-light.woff2) format('woff2');
+  src: url(./futuralight-light.woff) format('woff');
+  src: url(./futuralight-light.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url(./IBMPlexMono-SemiBold.woff2) format('woff2');
+  src: url(./IBMPlexMono-SemiBold.woff) format('woff');
+  src: url(./IBMPlexMono-SemiBold.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url(./IBMPlexMono.woff2) format('woff2');
+  src: url(./IBMPlexMono.woff) format('woff');
+  src: url(./IBMPlexMono.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url(./Inter-Regular.woff2) format('woff2');
+  src: url(./Inter-Regular.woff) format('woff');
+  src: url(./Inter-Regular.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'machrie';
+  src: url(./machrie.woff2) format('woff2');
+  src: url(./machrie.woff) format('woff');
+  src: url(./machrie.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url(./Montserrat-Light.woff2) format('woff2');
+  src: url(./Montserrat-Light.woff) format('woff');
+  src: url(./Montserrat-Light.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 300;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url(./Roboto-Light.woff2) format('woff2');
+  src: url(./Roboto-Light.woff) format('woff');
+  src: url(./Roboto-Light.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 300;
+}
+@font-face {
+  font-family: 'SourceSerif';
+  src: url(./Source\ Serif\ Pro\ Light.woff2) format('woff2');
+  src: url(./Source\ Serif\ Pro\ Light.woff) format('woff');
+  src: url(./Source\ Serif\ Pro\ Light.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 300;
+}
+@font-face {
+  font-family: 'SourceSerif';
+  src: url(./Source\ Serif\ Pro\ SemiBold.woff2) format('woff2');
+  src: url(./Source\ Serif\ Pro\ SemiBold.woff) format('woff');
+  src: url(./Source\ Serif\ Pro\ SemiBold.ttf) format('ttf');
+  font-style: normal;
+  font-weight: 600;
+}

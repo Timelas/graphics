@@ -1,0 +1,165 @@
+.dress {
+	background: var(--wite, #F7F3EA);
+	padding-top: calc(117 / 16 * 1rem);
+	padding-bottom: calc(95 / 16 * 1rem);
+		scroll-margin-top: 127px; 
+	@media (max-width: 992px){
+		scroll-margin-top: 0; 
+	}
+	@media (max-width: 992px){
+		padding-top: calc(130.5 / 16 * 1rem);
+		padding-bottom: calc(131.5 / 16 * 1rem);  
+	}
+	@media (max-width: 600px){
+		padding-top: calc(115 / 16 * 1rem);
+		padding-bottom: calc(133.53 / 16 * 1rem);  
+	}
+}
+.dress__container {
+
+}
+.dress_wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+.dress__title {
+	max-width: calc(607 / 16 * 1rem);
+
+}
+.dress__title:not(:last-child) {
+	margin-bottom: calc(16 / 16 * 1rem);
+}
+
+.dress__text {
+	max-width: calc(575 / 16 * 1rem);
+	@media (max-width: 600px){
+	max-width: calc(305 / 16 * 1rem);
+
+	}
+}
+.dress__wrapper {
+margin-top: calc(86 / 16 * 1rem);
+@media (max-width: 992px){
+margin-top: calc(43 / 16 * 1rem);
+}
+@media (max-width: 600px){
+margin-top:calc(32 / 16 * 1rem);
+}
+
+}
+.dress__color {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	row-gap: calc(15 / 16 * 1rem);
+	column-gap: calc(32 / 16 * 1rem);
+	align-items: center;
+	@media (max-width: 992px){
+		column-gap: calc(19 / 16 * 1rem); 
+	}
+	@media (max-width: 600px){
+		column-gap: calc(12 / 16 * 1rem); 
+
+		}
+}
+
+.color-01{
+   border: calc(1 / 16 * 1rem) solid var( --main-header);
+   border-radius:  0 0 1000px 1000px;
+	background: var(--dress-color-01);
+	width: calc(145 / 16 * 1rem);
+	height: calc(149 / 16 * 1rem);
+	@media (max-width: 992px){
+		width: calc(83 / 16 * 1rem);
+		height: calc(86 / 16 * 1rem);
+	}
+	@media (max-width: 600px){
+		width: calc(52.11 / 16 * 1rem);
+		height: calc(54.4 / 16 * 1rem);
+	}
+	@media (max-width: 380px){
+		width: calc(42.11 / 16 * 1rem);
+		height: calc(44.4 / 16 * 1rem);
+	}
+}
+.color-02{
+   border: calc(1 / 16 * 1rem) solid var( --main-header);
+   clip-path: polygon(49.58% 1.10%,58% 18%,73% 6%,72% 25%,91% 22%,81% 38%,100% 44%,83% 54%,97% 68%,77% 69%,83% 87%,65% 79%,62.14% 97.01%,50% 83%,38.84% 97.03%,35% 79%,17.98% 85.64%,23% 69%,3.28% 68.05%,15.46% 54.28%,0.00% 44.83%,19% 38%,10.26% 21.35%,28% 25%,26.86% 6.38%,42% 18%);
+	background: var(--dress-color-02);
+	width: calc(156 / 16 * 1rem);
+	height: calc(156 / 16 * 1rem);
+	@media (max-width: 992px){
+		width: calc(90 / 16 * 1rem);
+		height: calc(90 / 16 * 1rem);
+	}
+	@media (max-width: 600px){
+		width: calc(56 / 16 * 1rem);
+		height: calc(56 / 16 * 1rem);
+	}
+	@media (max-width: 380px){
+		width: calc(43 / 16 * 1rem);
+		height: calc(43 / 16 * 1rem);
+	}
+}
+.color-03{
+   border: calc(1 / 16 * 1rem) solid var( --main-header);
+   background: var(--dress-color-03);
+	width: calc(149 / 16 * 1rem);
+	height: calc(149 / 16 * 1rem);
+	@media (max-width: 992px){
+		width: calc(86 / 16 * 1rem);
+		height: calc(86 / 16 * 1rem);
+	}
+	@media (max-width: 600px){
+		width: calc(53.64 / 16 * 1rem);
+		height: calc(54.4 / 16 * 1rem);
+	}
+	@media (max-width: 380px){
+		width: calc(43.64 / 16 * 1rem);
+		height: calc(44.4 / 16 * 1rem);
+	}
+}
+.color-04{
+   border: calc(1 / 16 * 1rem) solid var( --main-header);
+   border-radius: 1000px 1000px  0 0 ;
+	background: var(--dress-color-04);
+	width: calc(145 / 16 * 1rem);
+	height: calc(149 / 16 * 1rem);
+	@media (max-width: 992px){
+		width: calc(83 / 16 * 1rem);
+		height: calc(86 / 16 * 1rem);
+	}
+	@media (max-width: 600px){
+		width: calc(51.34 / 16 * 1rem);
+		height: calc(54.4 / 16 * 1rem);
+	}
+	@media (max-width: 380px){
+		width: calc(41.24 / 16 * 1rem);
+		height: calc(44.4 / 16 * 1rem);
+	}
+}
+.color-05{
+   border: calc(1 / 16 * 1rem) solid var( --main-header);
+   border-radius: 50%;
+	background: var(--dress-color-05);
+	width: calc(161 / 16 * 1rem);
+	height: calc(161 / 16 * 1rem);
+	@media (max-width: 992px){
+		width: calc(92 / 16 * 1rem);
+		height: calc(92 / 16 * 1rem);
+	}
+	@media (max-width: 600px){
+		width: calc(54.47 / 16 * 1rem);
+		height: calc(54.47 / 16 * 1rem);
+	}
+	@media (max-width: 380px){
+		width: calc(44.47 / 16 * 1rem);
+		height: calc(44.47 / 16 * 1rem);
+	}
+}
+
+
+
+

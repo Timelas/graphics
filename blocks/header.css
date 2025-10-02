@@ -1,0 +1,201 @@
+/*-----------------------------------------ШАПКА-----------------------------------------*/
+
+/*------------ШАПКА БУРГЕР-------------*/
+.header {
+	position: relative;
+	right: 0;
+	top: 0;
+	@media (max-width: 992px){
+	z-index: 20;  
+	}
+}
+.header_container {
+	position: fixed;
+	z-index: 200;
+	left: 0;
+	right: 0;
+	top: 0;
+	@media (min-width:992px){
+		position: fixed;
+		left: 0;
+		right: 0;
+		top: 0;
+		width: 100%;
+		height: calc(177 / 16 * 1rem);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+
+}
+.header__body {
+	@media (max-width: 992px){
+		display: flex;
+		justify-content: end;
+		padding-right: calc(40 / 16 * 1rem);
+		padding-top: calc(112 / 16 * 1rem) ;
+	}
+	@media (max-width: 520px){
+		padding-right: calc(20 / 16 * 1rem);
+		padding-top: calc(103 / 16 * 1rem);  
+	}
+}
+
+.header__burger {
+}
+.header__menu {
+	@media (max-width:992px){
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		  
+	}
+}
+.header__list {
+	display: flex;
+	align-items: center;
+	column-gap: calc(16 / 16 * 1rem);
+	row-gap: calc(4 / 16 * 1rem); 
+	flex-wrap: wrap;
+	
+}
+.header__link {
+	display: flex;
+	flex-direction: column;
+	color: var(--main-header, #171614);
+	font-size:calc(40 / 16 * 1rem);
+	font-family: var(--machrie-font, monospace);
+	font-weight: 400;
+	letter-spacing: calc(-1 / 16 * 1rem);
+	text-decoration: none;
+		@media (min-width:992px){
+			display: flex;
+			padding: calc(3 / 16 * 1rem) calc(26.3 / 16 * 1rem);
+			height: 46px;
+			border: calc(1 / 16 * 1rem) solid #171614;
+			box-shadow: calc(2 / 16 * 1rem) calc(4 / 16 * 1rem) 0 0 #000;
+			box-sizing: border-box;
+			align-items: center;
+			border-radius: calc(100 / 16 * 1rem);
+			text-align: center;
+			justify-content: center;
+			background-color: #e1ea7e;
+			transition: all 0.3s ease 0s;
+			text-decoration: none;
+			color: var(--main-header, #171614);
+			font-size: calc(20 / 16 * 1rem);
+			font-family: var(--IBMPlexMono-font ,monospace);
+			font-weight: 400;
+			letter-spacing: calc(-1 / 16 * 1rem);
+			text-transform: uppercase;
+				@media (any-hover: hover){
+					&:hover{
+						transform: translate(calc(4 / 16 * 1rem),calc(2 / 16 * 1rem));
+						box-shadow: 0px 0px 0 0#000;
+						font-weight: 600;
+					} 
+				
+			}
+		
+	}
+	@media (max-width: 520px){
+		font-size: calc(24 / 16 * 1rem);
+		line-height: 120.833333%; /* 29/24 */
+	}
+}
+/*------------ КОНЕЦ ШАПКИ-------------*/
+/* ----------------БУРГЕР------------------- */
+@media (max-width: 992px) {
+	.header__body {
+	}
+	.header__burger {
+		display: block;
+		width: calc(97 / 16 * 1rem);
+		height: calc(25 / 16 * 1rem);
+		position: relative;
+		z-index: 3;
+		top: 0;
+		right: 0;
+		@media (max-width: 520px){
+			width: calc(52 / 16 * 1rem);
+			height: calc(12 / 16 * 1rem); 
+		}
+	}
+
+	.header__burger.active {
+		width: calc(52 / 16 * 1rem);
+		height: calc(25 / 16 * 1rem);
+		@media (max-width: 520px){
+			width: calc(35.66 / 16 * 1rem);
+		}
+	}
+	.header__burger span {
+		position: absolute;
+		background-color: var(--main-header, #171614);
+		left: 0;
+		width: 100%;
+		height: calc(2 / 16 * 1rem);
+		top: calc(11 / 16 * 1rem);
+		transition: all 0.3s ease 0s;
+		@media (max-width: 520px){
+			top:calc(5 / 16 * 1rem);
+		}
+	}
+	.header__burger::before,
+	.header__burger::after {
+		content: "";
+		position: absolute;
+		background-color: var(--main-header, #171614);
+		width: 100%;
+		height: calc(2 / 16 * 1rem);
+		left: 0;
+		transition: all 0.3s ease 0s;
+
+	}
+	.header__burger::before {
+		top: 0;
+	}
+	.header__burger::after {
+		bottom: 0;
+	}
+	.header__burger.active::before {
+		transform: rotate(45deg);
+		top: calc(11 / 16 * 1rem);
+	}
+	.header__burger.active::after {
+		transform: rotate(-45deg);
+		bottom: calc(11 / 16 * 1rem);
+	}
+	.header__burger.active span {
+		transform: scale(0);
+	}
+	.header__menu {
+		position: fixed;
+		top: 0;
+		right: -100%;
+		width: 100%;
+		height: 100%;
+		transition: all 0.8s ease 0s;
+		background: var(--bg-header, #E9D6EC);
+		z-index: 2;
+		overflow: auto;
+	}
+	.header__menu.active {
+		right: 0;
+	}
+	.header__list {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		flex-direction: column;
+		row-gap: calc(30 / 16 * 1rem);
+		padding: calc(20 / 16 * 1rem);
+
+	}
+}
+@media (max-width: 520px){
+	.header__list {
+		row-gap: calc(10 / 16 * 1rem);
+	}
+}

@@ -1,0 +1,170 @@
+/* главный общий стиль для title */
+.title {
+	color: var(--main-header, #171614);
+	font-size: calc(64 / 16 * 1rem);
+	font-family: var(--machrie-font,sans-serif);
+	font-weight: 600;
+	letter-spacing: calc(1 / 16 * 1rem);
+	text-transform: uppercase;
+	@media (max-width: 650px){
+		font-size: calc(40 / 16 * 1rem);
+	}
+}
+.text{
+	display: flex;
+	flex-direction: column;
+	row-gap: calc(24 / 16 * 1rem);
+	color:var(--main-header, #171614);
+	font-size: calc(24 / 16 * 1rem);
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: calc(-1 / 16 * 1rem);
+	@media (max-width: 650px){
+		font-size: calc(16 / 16 * 1rem);  
+	}
+}
+.line{
+	border-top: calc(1 / 16 * 1rem) solid var(--main-header, #171614);
+	border-bottom: calc(1 / 16 * 1rem) solid var(--main-header, #171614);
+	height: calc(100 / 16 * 1rem);
+	width: 100%;
+	background: url('../image/data/chahmat_line.png');
+}
+/* ------------------------------------ */
+.location {
+	padding-top: calc(90 / 16 * 1rem);
+	padding-bottom: calc(123 / 16 * 1rem);
+	background: var(--wite, #F7F3EA);
+	scroll-margin-top: 177px; 
+	@media (max-width: 992px){
+	padding-bottom: calc(85 / 16 * 1rem);
+	scroll-margin-top: 0; 
+	}
+	@media (max-width: 700px){
+	padding-top: calc(57 / 16 * 1rem);
+	padding-bottom: calc(55 / 16 * 1rem);
+	}
+}
+.location__container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	row-gap: calc(71 / 16 * 1rem);
+	padding: 0 calc(20 / 16 * 1rem) 0 ;
+	@media (max-width: 992px){
+		row-gap: calc(41 / 16 * 1rem); 
+	}
+
+}
+.location__title {
+	position: relative;
+	z-index: 1;
+}
+.location__title::after{
+	position: absolute;
+	content: '';
+	z-index: -1;
+	right: calc(-74 / 16 * 1rem);
+	top: calc(-68 / 16 * 1rem);
+	height: calc(149 / 16 * 1rem);
+	width: calc(149 / 16 * 1rem);
+	background: url('../image/location/Star.png')  no-repeat;
+	background-size: cover;
+	@media (max-width: 700px){
+	height: calc(108 / 16 * 1rem);
+	width: calc(108 / 16 * 1rem); 
+	right: calc(-50 / 16 * 1rem);
+	top: calc(-48 / 16 * 1rem);
+	background-size: cover;
+	background: url('../image/location/Star.png') auto no-repeat;
+
+	}
+}
+.location__wrapper {
+	/* display: flex; */
+	display: grid;
+	grid-template-columns: repeat(2, minmax(calc(300 / 16 * 1rem),calc(505 / 16 * 1rem)));
+	column-gap: calc(42 / 16 * 1rem);
+	@media (max-width: 992px){
+	grid-template-columns: repeat(1, minmax(calc(300 / 16 * 1rem),calc(505 / 16 * 1rem)));
+
+		/* grid-template-columns: repeat(1, minmax(300px,505px)); */
+		row-gap: calc(41 / 16 * 1rem);  
+	}
+	@media (max-width: 700px){
+		row-gap: calc(16 / 16 * 1rem);  
+	}
+}
+.location__block {
+	border: calc(1 / 16 * 1rem) solid #171614;
+	border-radius: calc(10 / 16 * 1rem);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	justify-content: flex-end;
+	padding: calc(94 / 16 * 1rem) calc(25 / 16 * 1rem) calc(95 / 16 * 1rem);
+	box-shadow: calc(2 / 16 * 1rem) calc(4 / 16 * 1rem) 0 0 #000;
+	@media (max-width: 992px){
+		padding: calc(90 / 16 * 1rem) calc(15 / 16 * 1rem) calc(81 / 16 * 1rem);
+	}
+	@media (max-width: 700px){
+		padding: calc(51 / 16 * 1rem) calc(15 / 16 * 1rem) calc(39 / 16 * 1rem);
+	}
+
+}
+.location__block--img{
+	margin-bottom: calc(24 / 16 * 1rem);
+}
+.location__block--contant{
+}
+.location__block--img img{
+	object-fit: cover;
+	width: 100%;
+	height: 100%;
+}
+.location__block--name {
+	color: var(--main-header, #171614);
+	font-size: calc(24 / 16 * 1rem);
+	font-family: var(--machrie-font,sans-serif);
+	font-weight: 600;
+	line-height: calc(29 / 16 * 1rem);
+	text-transform: none;
+	margin-bottom: calc(8 / 16 * 1rem);
+	@media (max-width: 700px){
+		font-size: calc(20 / 16 * 1rem);
+	}
+	
+	@media (max-width: 350px){
+		font-size: calc(14 / 16 * 1rem);
+	}
+}
+.location__block--adress {
+	display: flex;
+	flex-direction: column;
+	color: var(--main-header, #171614);
+	font-size: calc(24 / 16 * 1rem);
+	font-family: var(--futura-font),sans-serif;
+	font-weight: 400;
+	letter-spacing: calc(-1 / 16 * 1rem);
+	text-transform: none;
+	@media (max-width: 700px){
+		font-size: calc(16 / 16 * 1rem);
+	}
+}
+.location-1{
+	max-width: calc(128 / 16 * 1rem);
+	max-height: calc(106 / 16 * 1rem);
+	@media (max-width: 700px){
+	max-width: calc(87 / 16 * 1rem);
+	max-height: calc(73 / 16 * 1rem);
+	}
+}
+.location-2{
+	max-width: calc(131 / 16 * 1rem);
+	max-height: calc(101 / 16 * 1rem);
+	@media (max-width: 700px){
+		max-width: calc(93 / 16 * 1rem);
+		max-height: calc(71 / 16 * 1rem);
+		}
+}

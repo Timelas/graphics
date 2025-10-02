@@ -1,0 +1,324 @@
+.question {
+
+	background: var(--wite, #F7F3EA);
+	padding-top: 133px;
+	padding-bottom: 133px;
+	background:  url('../image/question/star.png') 72% 22%/ 190px 190px no-repeat, url('../image/question/Star2.png') 69% 86%/ 295px 295px no-repeat, url('../image/question/figure.png') 87% 57%/  156px 121.38px no-repeat;
+	
+	@media (max-width: 1000px){
+		background:  url('../image/question/star.png') 56% 10%/ 113px 113px no-repeat, url('../image/question/Star2.png') 88% 4%/ 174px 174px no-repeat, url('../image/question/figure.png') 86% 24%/ 92.13px 71.69px  no-repeat;
+
+ }
+
+	@media (max-width: 981.98px){
+		padding-top: 266.5px;
+		padding-bottom: 157.5px;  
+	}
+	@media (max-width: 650px){
+		background:  url('../image/question/star.png') 37% 6%/ 72px 71px no-repeat, url('../image/question/Star2.png') 74% 0%/ 111px 111px no-repeat, url('../image/question/figure.png') 81% 13%/ 58.8px 45.75px  no-repeat;
+		padding-top: 153px;
+		padding-bottom: 53px;  
+	}
+}
+.question__container {
+
+}
+.question__wrapper{
+	display: flex;
+	flex-direction: column;
+	width: 50%;
+	/* row-gap: 36px; */
+	@media (max-width: 1000px){
+		  width: 91.9%;
+	}
+	@media (max-width: 650px){
+		  width: 100%;
+	/* row-gap: 0px; */
+
+	}
+}
+
+.question__contant {
+}
+.question__contant__title {
+	margin-bottom: 42px;
+	@media (max-width: 650px){
+		margin-bottom: 24px;
+
+ }
+}
+.question__contant__text {
+	display: flex;
+	flex-direction: column;
+	row-gap: 36px;
+	margin-bottom: 42px;
+	@media (max-width: 650px){
+		row-gap: 16px;
+		margin-bottom: 16px;
+
+ }
+}
+.question__form {
+	width:  90%;
+}
+.question__form__inner {
+}
+.question__input {
+	width: 100%;
+	height: 64px;
+	display: flex;
+	padding: 2px 24px;
+	border: 1px solid var(--main-header, #171614);
+	align-items: center;
+	border-radius: 10px;
+	color: var(--main-header, #171614);
+	font-size: 24px;
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: -1px;
+	@media (max-width: 650px){
+		padding: 2px 14px;
+		height: 38px;
+	font-size: 16px;
+	}
+}
+.question__check {
+	margin-top: 36px;
+	@media (max-width: 650px){
+		margin-top: 16px;
+		  
+	}
+}
+.question__check--inner{
+	display: flex;
+	column-gap: 90px;
+	margin-bottom: 36px;
+	@media (max-width: 650px){
+		flex-direction: column;
+		row-gap: 16px;
+	margin-bottom: 16px;
+		  
+	}
+	/* justify-content: space-between; */
+}
+.question__check-block {
+}
+.question__ather-text,
+.radio-block__title,
+.check-block__title {
+	color: var(--main-header, #171614);
+	font-size: 24px;
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: -1px;
+	display: inline-flex;
+	align-items: center;
+	cursor: pointer;
+	position: relative;
+	width: 100%;
+	margin-bottom: 28px;
+	@media (max-width: 650px){
+		font-size: 16px;
+	margin-bottom: 16px;
+		  
+	}
+}
+.check__eat {
+}
+.options,
+.form__item {
+	display: flex;
+	flex-direction: column;
+	row-gap: 13px;
+}
+.checkbox {
+}
+.checkbox__input {
+	display: none;
+}
+.checkbox__input:checked + .checkbox__label::after {
+	transform: scale(1);
+}
+.checkbox__label {
+	color: var(--main-header, #171614);
+	font-size: 24px;
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: -1px;
+	display: inline-flex;
+	align-items: center;
+	cursor: pointer;
+	position: relative;
+	width: 100%;
+	@media (max-width: 650px){
+		font-size: 16px;
+		  
+	}
+}
+.checkbox__label::before{
+	content: '';
+	flex: 0 0 18px;
+	align-self: flex-start;
+	height: 18px;
+	border: 1px solid var(--main-header, #171614);
+	background: var(var(--wite), #F7F3EA);
+	border-radius: 1px;
+	margin-right: 10px;
+}
+.checkbox__label::after{
+	transition: transform 0.5s ease 0s;
+
+	content: '';
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 1px;
+	top: 1px;
+	/* display: block; */
+	z-index: 2;
+	background: url("../image/question/check1.svg")  no-repeat, var(--yellow, #E1EA7E);
+	background-size: 15px 10px; 
+	background-position: 2px 4px;
+	background-size: 15px 10px; 
+	transform: scale(0);
+}
+.checkbox__input:checked + .checkbox__label::after {
+}
+
+.checkbox__text {
+	display: flex;
+	width: 100%;
+	align-items: center;
+}
+.question__ather {
+}
+.question__ather-text {
+}
+.question__form__btn {
+	width: 100%;
+	height: 64px;
+	display: flex;
+	text-decoration: none;
+	justify-content: center;
+	text-align: center;
+	padding: 2px 24px;
+	border: 1px solid var(--main-header, #171614);
+	align-items: center;
+	border-radius: 10px;
+	color: var(--main-header, #171614);
+	background: var(--yellow, #E1EA7E);
+	font-size: 24px;
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: -1px;
+	margin-top: 42px;
+transition: background 0.3s ease 0s;
+cursor: pointer;
+
+	@media (max-width: 650px){
+		padding: 2px 14px;
+		height: 38px;
+	font-size: 16px;
+	margin-top: 16px;
+	}
+}
+
+.question__form__btn:hover{
+	background: var(--purple, #E9D6EC);
+
+}
+.check-block__title{
+
+}
+
+
+
+/* ----------------------------------- */
+
+.question__radio-block {
+}
+.radio-block__title {
+}
+.radio__eat {
+}
+.form__item {
+}
+.options {
+}
+.radio {
+}
+.options__item {
+	display: flex;
+	align-items: center;
+}
+.radio__input {
+	display: none;
+}
+.radio__input:checked + .radio__label::after {
+	transform: scale(1);
+}
+.options__input {
+}
+.options__label::before {
+	content: '';
+	flex: 0 0 18px;
+	align-self: flex-start;
+	height: 18px;
+	border: 1px solid var(--main-header, #171614);
+	background: var(var(--wite), #F7F3EA);
+	border-radius: 1px;
+	margin-right: 10px;
+}
+.options__label::after {
+	transition: transform 0.5s ease 0s;
+	content: '';
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 1px;
+	top: 1px;
+	/* display: block; */
+	z-index: 2;
+	background: url("../image/question/check1.svg")  no-repeat, var(--yellow, #E1EA7E);
+	background-size: 15px 10px; 
+	background-position: 2px 4px;
+	transform: scale(0);
+}
+.options__label {
+	color: var(--main-header, #171614);
+	font-size: 24px;
+	font-family: var(--futura-font,sans-serif);
+	font-weight: 400;
+	letter-spacing: -1px;
+	display: inline-flex;
+	align-items: center;
+	cursor: pointer;
+	position: relative;
+	@media (max-width: 650px){
+		font-size: 16px;
+		  
+	}
+}
+.options__label {
+}
+.radio__label {
+}
+.radio__text {
+	display: flex;
+	align-items: center;
+}
+
+.error-message {
+	font-family: var(--futura-font,sans-serif);
+	color: red;
+	font-size: 16px;
+	margin-top: 7px;
+	@media (max-width: 650px){
+		font-size: 14px;
+		  
+	}
+}
+
+.success-message {
+	text-align: center;
+}
